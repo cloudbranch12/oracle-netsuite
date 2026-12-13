@@ -123,3 +123,4 @@ The account-level base currency can only be changed by an administrator before a
 Oracle NetSuite is a trademark of Oracle Corporation. This page provides operational guidance for Windows users accessing the NetSuite cloud application; it is not affiliated with or endorsed by Oracle. Feature availability depends on your licensed edition and account configuration.
 
 <!-- m:4e0f0d9e7a -->
+
